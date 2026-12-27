@@ -1,8 +1,3 @@
-## Contributors
-
-- Chahd Houib
-
-
 Creators:
 -Chahd Dhweeb
 -Mahdi bouhlel
@@ -10,3 +5,8 @@ Creators:
 
 github link:
 https://github.com/mahdibouhlel/Guess-the-number-
+
+
+## Contributors
+
+- Chahd Houib
